@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Heart, PenLine, Send, Stars, UserRound, Sparkles, Quote } from 'lucide-react';
 import { submitToGoogleSheets } from '@/lib/googleSheets';
+import SectionBackdrop from './SectionBackdrop';
 
 
 export default function BlessingsSection({ event = 'wedding' }: { event?: string }) {
@@ -63,8 +64,10 @@ export default function BlessingsSection({ event = 'wedding' }: { event?: string
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden bg-[linear-gradient(180deg,#ffffff_0%,#fdfbf7_45%,#f9f6f0_100%)] px-4 py-24 sm:px-6 lg:px-8 md:py-32"
+      className="relative overflow-hidden bg-[#fdfbf7] px-4 py-24 sm:px-6 lg:px-8 md:py-32"
     >
+      <SectionBackdrop src="/download (20).jpg" veil={0.5} position="center bottom" />
+
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <motion.div
           animate={{ x: [0, 40, 0], y: [0, -30, 0], scale: [1, 1.2, 1] }}

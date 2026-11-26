@@ -29,3 +29,9 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+/* While the door opener is closed, the doors' own "Tap to open"
+   prompt sits where the music hint would — tapping the doors starts the music anyway. */
+html.doors-closed [data-music-hint] {
+  display: none;
+}

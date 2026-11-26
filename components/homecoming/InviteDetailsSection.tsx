@@ -54,7 +54,7 @@ export default function InviteDetailsSection() {
           transition={{ duration: 1 }}
           className="mb-8 font-serif text-4xl font-light tracking-widest text-[#3a3022] sm:text-5xl"
         >
-          NIPUN <span className="text-[#a81c1c]">&amp;</span> ACHINI
+          SENURA <span className="text-[#a81c1c]">&amp;</span> SHASHINI
         </motion.h2>
 
         <motion.div

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { EnvelopeOpener } from '@/components/envelope-opener';
+import { DoorOpener } from '@/components/door-opener';
 import HeroSection from '@/components/sections/HeroSection';
 import CeremonyDetails from '@/components/sections/CeremonyDetails';
 import CountdownSection from '@/components/sections/CountdownSection';
@@ -12,6 +12,7 @@ import MusicPlayer from '@/components/MusicPlayer';
 
 export default function ChurchFunction() {
   const [isOpened, setIsOpened] = useState(false);
+  const [doorsGone, setDoorsGone] = useState(false);
 
   useEffect(() => {
     const html = document.documentElement;
@@ -23,9 +24,14 @@ export default function ChurchFunction() {
       {/* Persistent floating music player */}
       <MusicPlayer />
 
-      {!isOpened ? (
-        <EnvelopeOpener onEnvelopeOpen={() => setIsOpened(true)} />
-      ) : (
+      {!doorsGone && (
+        <DoorOpener
+          onOpenStart={() => setIsOpened(true)}
+          onOpenComplete={() => setDoorsGone(true)}
+        />
+      )}
+
+      {isOpened && (
         <>
           <HeroSection />
           <CeremonyDetails hideReception={true} />

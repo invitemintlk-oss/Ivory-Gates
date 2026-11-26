@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Heart, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 
 
 
@@ -34,7 +34,7 @@ export default function FooterSection() {
             </div>
 
             <h2 className="mb-6 font-serif text-5xl font-medium tracking-wide text-[#3a3022] md:text-6xl">
-              A <span className="text-3xl text-[#c9a227]">&</span> N
+              S <span className="text-3xl text-[#c9a227]">&</span> S
             </h2>
             <p className="mx-auto max-w-xl text-sm font-light leading-relaxed text-[#8c7a6b]">
               We look forward to sharing our joy and celebrating our holy union surrounded by the people we love most.
@@ -57,17 +57,24 @@ export default function FooterSection() {
           </p>
         </motion.div>
 
-        <div className="flex flex-col items-center justify-between gap-4 px-4 text-center text-xs font-semibold tracking-[0.1em] text-[#a67c00] md:flex-row md:text-left">
-          <div className="space-y-2">
-            <p className="!text-[#a67c00]">
-              &copy; {new Date().getFullYear()} ACHINI & NIPUN. All rights reserved.
-            </p>
-            <p className="!text-[#a67c00]">
-              Design and created by <span className="!text-[#a67c00] font-bold">InviteMint</span> | Connect WhatsApp: <a href="https://wa.me/94707819074" target="_blank" rel="noopener noreferrer" className="!text-[#a67c00] hover:underline hover:text-[#c9a227] transition-colors">+94 70 781 9074</a>
-            </p>
-          </div>
-          <p className="flex items-center justify-center gap-1.5 whitespace-nowrap text-[#8c7a6b]">
-            Crafted with <Heart className="h-3 w-3 fill-[#c9a227] text-[#c9a227] animate-pulse" /> for our special day
+        <div className="flex flex-col items-center justify-center px-4 text-center">
+          <p className="mt-2 font-sans text-xs tracking-wider text-[#a67c00]">
+            Want a beautiful wedding website like this? Create yours with{' '}
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href="https://wa.me/94707819074"
+              className="font-semibold text-[#3a3022] underline decoration-[#c9a227]/60 underline-offset-4 transition-colors hover:text-[#c9a227]"
+            >
+              invitemint
+            </a>
+          </p>
+          <p className="mt-3 flex items-center gap-2 text-[10px] uppercase tracking-[0.35em] text-[#8c7a6b]">
+            <span className="h-px w-6 bg-[#c9a227]/50" />
+            <span>
+              Template: <span className="font-serif text-xs normal-case italic tracking-[0.12em] text-[#a67c00]">Ivory Gates</span>
+            </span>
+            <span className="h-px w-6 bg-[#c9a227]/50" />
           </p>
         </div>
 

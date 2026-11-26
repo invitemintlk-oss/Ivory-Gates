@@ -141,10 +141,7 @@ export default function RSVPSection() {
             </span>
           </h2>
           <p className="mx-auto mt-8 max-w-lg text-lg text-[#8c7a6b] leading-relaxed font-bold uppercase tracking-[0.1em]">
-            PLEASE RSVP BY 10TH OF JULY 2026
-          </p>
-          <p className="mx-auto mt-2 max-w-lg text-base text-[#8c7a6b] leading-relaxed uppercase tracking-[0.1em]">
-            NIPUN: 071 237 7030 | ACHINI: 076 637 3619
+            PLEASE RSVP BY 10TH OF MAY 2027
           </p>
         </motion.div>
 

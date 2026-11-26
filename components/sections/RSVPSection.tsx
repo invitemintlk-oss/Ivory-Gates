@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Send, Heart, Mail, User, Users, Coffee, Sparkles } from 'lucide-react';
 import { submitToGoogleSheets } from '@/lib/googleSheets';
+import SectionBackdrop from './SectionBackdrop';
 
 export default function RSVPSection({ event = 'wedding' }: { event?: string }) {
   const { ref, inView } = useInView({ threshold: 0.15, triggerOnce: true });
@@ -64,8 +65,10 @@ export default function RSVPSection({ event = 'wedding' }: { event?: string }) {
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden bg-[linear-gradient(180deg,#ffffff_0%,#fdfbf7_45%,#f9f6f0_100%)] px-4 sm:px-6 lg:px-8 py-24 md:py-32"
+      className="relative overflow-hidden bg-[#fdfbf7] px-4 sm:px-6 lg:px-8 py-24 md:py-32"
     >
+      <SectionBackdrop src="/download (19).jpg" veil={0.55} position="center top" />
+
       {/* Premium Ambient Backdrop */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <motion.div
@@ -140,13 +143,6 @@ export default function RSVPSection({ event = 'wedding' }: { event?: string }) {
               </motion.svg>
             </span>
           </h2>
-          <p className="mx-auto mt-8 max-w-lg text-lg text-[#8c7a6b] leading-relaxed font-bold uppercase tracking-[0.1em]">
-            PLEASE RSVP BY 5TH OF JULY 2026
-          </p>
-          <p className="mx-auto mt-2 max-w-lg text-base text-[#8c7a6b] leading-relaxed uppercase tracking-[0.1em]">
-            ACHINI: 076 637 3619 <br/>
-            NIPUN: 071 237 7030
-          </p>
         </motion.div>
 
         {/* 3D Glassmorphic Form Container */}

@@ -136,10 +136,10 @@ export default function OpeningSequence({ onComplete }: OpeningSequenceProps) {
               <span className="block">PIUMI</span>
             </h1>
             <p className="text-sm md:text-base text-ivory/80 font-light tracking-wide mt-6 mb-2">
-              Bride's Parents: Mother - T H Anusha Shiranthi | Father - G Dayawansa
+              Bride's Parents: Mother - K A Dilani Kumari | Father - R M Sunil Jayasinghe
             </p>
             <p className="text-sm md:text-base text-ivory/80 font-light tracking-wide mb-6">
-              Groom's Parents: Mother - M Helan Dammika Fernando | Father - W A Nelson Meril Fernando
+              Groom's Parents: Mother - W P Chandrika Silva | Father - H D Ranjith Wickramasinghe
             </p>
             <p className="text-xl md:text-2xl text-ivory font-light tracking-wide mt-2">
               Together with their families invite you

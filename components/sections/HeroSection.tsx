@@ -28,20 +28,45 @@ export default function HeroSection() {
   return (
     <section
       ref={ref}
-      className="relative min-h-[100svh] w-full overflow-hidden bg-[url('/images/hero_bg_mobile.png')] bg-cover bg-center sm:bg-none sm:bg-[linear-gradient(180deg,#ffffff_0%,#fdfbf7_55%,#f9f6f0_100%)]"
+      className="relative min-h-[100svh] w-full overflow-hidden bg-[#f6ecdc]"
     >
-      <div className="pointer-events-none absolute inset-0 opacity-[0.3] mix-blend-multiply">
-        <div
-          className="h-full w-full"
-          style={{
-            backgroundImage:
-              'linear-gradient(rgba(201,162,39,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(201,162,39,0.15) 1px, transparent 1px)',
-            backgroundSize: '52px 52px',
-          }}
-        />
+      {/* Mobile: floral gold frame (portrait artwork fits the phone screen) */}
+      <motion.div
+        aria-hidden="true"
+        initial={{ opacity: 0, scale: 1.06 }}
+        animate={inView ? { opacity: 1, scale: 1 } : {}}
+        transition={{ duration: 1.8, ease: 'easeOut' }}
+        className="pointer-events-none absolute inset-0 bg-cover bg-center sm:hidden"
+        style={{ backgroundImage: 'url("/ac13f94bb606c5933943a9c5350ba0de.jpg")' }}
+      />
+
+      {/* Tablet / desktop: flowing ivory silk with a soft central glow */}
+      <motion.div
+        aria-hidden="true"
+        initial={{ opacity: 0, scale: 1.08 }}
+        animate={inView ? { opacity: 1, scale: 1 } : {}}
+        transition={{ duration: 2, ease: 'easeOut' }}
+        className="pointer-events-none absolute inset-0 hidden bg-cover bg-center sm:block"
+        style={{ backgroundImage: 'url("/download%20(20).jpg")' }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 hidden sm:block"
+        style={{
+          background:
+            'radial-gradient(ellipse 60% 70% at 50% 50%, rgba(255,252,246,0.82) 0%, rgba(255,250,240,0.55) 55%, rgba(246,236,220,0.15) 100%)',
+        }}
+      />
+
+      {/* Thin gold inset border on desktop to echo the mobile frame */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-6 hidden rounded-[2px] border border-[#c9a227]/35 sm:block lg:inset-10"
+      >
+        <div className="absolute inset-2 border border-[#c9a227]/15" />
       </div>
 
-      <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-4xl flex-col items-center justify-center px-4 py-20 text-center sm:px-8">
+      <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-4xl flex-col items-center justify-center px-10 py-24 text-center sm:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -61,7 +86,7 @@ export default function HeroSection() {
           transition={{ duration: 1.1, delay: 0.1 }}
           className="mt-6 font-serif text-5xl font-light leading-tight tracking-[0.08em] text-[#3a3022] sm:text-6xl md:text-7xl lg:text-8xl"
         >
-          ACHINI <span className="text-[#c9a227]">&amp;</span> NIPUN
+          SHASHINI <span className="text-[#c9a227]">&amp;</span> SENURA
         </motion.h1>
 
         <motion.div
@@ -71,12 +96,11 @@ export default function HeroSection() {
           className="mt-10 max-w-2xl"
         >
           <div className="text-xs uppercase leading-loose tracking-[0.2em] text-[#8c6a16] sm:text-sm">
-            TOGETHER WITH THEIR PARENTS<br/>
-            MR. &amp; MRS. PERERA AND MR. &amp; MRS. GURUSINGHA<br/><br/>
-            REQUEST THE HONOUR OF THE PRESENCE OF
+            TOGETHER WITH THEIR FAMILIES<br/><br/>
+            REQUEST THE HONOUR OF THE PRESENCE OF{' '}
             <Suspense fallback={<div className="my-3"></div>}>
               <GuestInvitation />
-            </Suspense>
+            </Suspense>{' '}
             AT THE CELEBRATION OF THEIR MARRIAGE
           </div>
         </motion.div>
@@ -85,16 +109,16 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 24 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 1, delay: 0.4 }}
-          className="mt-12 rounded-3xl border border-[#c9a227]/30 bg-white/70 px-8 py-6 backdrop-blur-md shadow-[0_15px_40px_rgba(201,162,39,0.1)] sm:px-12"
+          className="mt-12 rounded-3xl border border-[#c9a227]/30 bg-white/70 px-6 py-6 whitespace-nowrap backdrop-blur-md shadow-[0_15px_40px_rgba(201,162,39,0.1)] sm:px-12"
         >
-          <div className="flex items-center justify-center gap-6 text-[#3a3022]">
+          <div className="flex items-center justify-center gap-4 sm:gap-6 text-[#3a3022]">
             <div className="text-right">
-              <p className="text-xs uppercase tracking-[0.2em] text-[#c9a227]">JULY</p>
-              <p className="mt-1 text-sm tracking-[0.1em] font-medium">THURSDAY 23</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-[#c9a227]">MAY</p>
+              <p className="mt-1 text-sm tracking-[0.1em] font-medium">THURSDAY 20</p>
             </div>
             <div className="h-12 w-px bg-[#c9a227]/30"></div>
             <div className="text-left">
-              <p className="text-xs uppercase tracking-[0.2em] text-[#c9a227]">2026</p>
+              <p className="text-xs uppercase tracking-[0.2em] text-[#c9a227]">2027</p>
               <p className="mt-1 text-sm tracking-[0.1em] font-medium">AT 4:00 PM</p>
             </div>
           </div>

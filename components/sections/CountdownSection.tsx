@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useEffect, useMemo, useState } from 'react';
 import { Heart, Stars, Sparkles } from 'lucide-react';
+import SectionBackdrop from './SectionBackdrop';
 
 interface TimeLeft {
   days: number;
@@ -18,7 +19,7 @@ export default function CountdownSection() {
     triggerOnce: true,
   });
 
-  const targetDate = useMemo(() => new Date('2026-07-23T16:00:00').getTime(), []);
+  const targetDate = useMemo(() => new Date('2027-05-20T16:00:00').getTime(), []);
 
   const getTimeLeft = (): TimeLeft => {
     const now = new Date().getTime();
@@ -65,8 +66,10 @@ export default function CountdownSection() {
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden bg-[linear-gradient(180deg,#ffffff_0%,#fdfbf7_45%,#f9f6f0_100%)] px-4 py-24 sm:px-6 lg:px-8 md:py-32"
+      className="relative overflow-hidden bg-[#fdfbf7] px-4 py-24 sm:px-6 lg:px-8 md:py-32"
     >
+      <SectionBackdrop src="/download (20).jpg" veil={0.45} position="center" />
+
       {/* Premium Atmosphere */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <motion.div

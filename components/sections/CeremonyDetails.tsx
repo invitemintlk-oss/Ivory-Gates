@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Clock3, MapPin, Sparkles, Crown } from 'lucide-react';
+import SectionBackdrop from './SectionBackdrop';
 
 export default function CeremonyDetails({ hideReception = false }: { hideReception?: boolean }) {
   const { ref, inView } = useInView({
@@ -38,8 +39,10 @@ export default function CeremonyDetails({ hideReception = false }: { hideRecepti
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden bg-[linear-gradient(180deg,#f9f6f0_0%,#ffffff_45%,#fdfbf7_100%)] px-4 sm:px-6 lg:px-8 py-24 md:py-32"
+      className="relative overflow-hidden bg-[#fdfbf7] px-4 sm:px-6 lg:px-8 py-24 md:py-32"
     >
+      <SectionBackdrop src="/download (19).jpg" veil={0.38} position="center" />
+
       {/* Background Ornaments */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute left-0 top-0 h-full w-full opacity-[0.2] mix-blend-multiply"

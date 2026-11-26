@@ -353,9 +353,9 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                       className="translate-y-2"
                     >
                       <h3 className="font-serif text-[1.4rem] tracking-[0.15em] text-[#591420] flex items-center justify-center gap-4">
-                        <span>NIPUN</span>
+                        <span>SENURA</span>
                         <span aria-hidden="true">&amp;</span>
-                        <span>ACHINI</span>
+                        <span>SHASHINI</span>
                       </h3>
                       <div className="mt-3 flex items-center justify-center gap-2">
                         <span className="h-[1px] w-12 bg-[#591420]/40" />
@@ -379,7 +379,7 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                       <Heart className="absolute inset-0 h-full w-full text-[#d4af37] drop-shadow-[0_8px_16px_rgba(0,0,0,0.4)]" fill="currentColor" strokeWidth={0} />
                       <Heart className="absolute inset-0 h-full w-full scale-[0.85] text-[#591420]" fill="currentColor" strokeWidth={0} />
                       <span className="relative z-10 font-serif text-[15px] font-semibold text-white tracking-widest translate-y-[-2px]">
-                        N ✦ A
+                        S ✦ S
                       </span>
                     </div>
                   </motion.div>
@@ -419,7 +419,7 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                     {/* Card frame */}
                     <div className="absolute inset-3 rounded-[18px] border border-[#a81c1c]/25" />
                     <div className="absolute left-1/2 top-4 h-8 w-8 -translate-x-1/2 rounded-full border border-[#a81c1c]/50 bg-white/70 text-center text-[10px] leading-8 text-[#7a1010]">
-                      NA
+                      SS
                     </div>
 
                     {/* Card ornament */}
@@ -429,10 +429,10 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                           Together with their families
                         </p>
                         <p className="text-[9px] leading-5 text-[#6a4d0d]">
-                          <span className="font-semibold">MR. & MRS. GURUSINGHA</span>
+                          <span className="font-semibold">MR. & MRS. WICKRAMASINGHE</span>
                         </p>
                         <p className="text-[9px] leading-5 text-[#6a4d0d]">
-                          <span className="font-semibold">MR. & MRS. PERERA</span>
+                          <span className="font-semibold">MR. & MRS. JAYASINGHE</span>
                         </p>
                       </div>
 
@@ -443,11 +443,11 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                       </div>
 
                       <h2 className="mt-5 font-serif text-4xl font-light tracking-[0.08em] text-[#7a1010]">
-                        NIPUN
+                        SENURA
                       </h2>
                       <p className="mt-1 font-serif text-lg italic text-[#a81c1c]">&</p>
                       <h2 className="font-serif text-4xl font-light tracking-[0.08em] text-[#7a1010]">
-                        ACHINI
+                        SHASHINI
                       </h2>
 
                       <p className="mx-auto mt-5 max-w-[240px] text-sm leading-7 text-[#5f5146]">
@@ -461,7 +461,7 @@ export function EnvelopeOpener({ onEnvelopeOpen }: EnvelopeOpenerProps) {
                       </div>
 
                       <p className="mt-5 text-[11px] uppercase tracking-[0.36em] text-[#7a1010]">
-                        July 26, 2026
+                        May 23, 2027
                       </p>
                     </div>
                   </div>

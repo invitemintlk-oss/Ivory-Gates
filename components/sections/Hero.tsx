@@ -91,9 +91,9 @@ export default function Hero() {
           variants={itemVariants}
         >
           <span className="block text-sm md:text-base opacity-75 mb-4">
-            Bride's Parents: Mother - T H Anusha Shiranthi | Father - G Dayawansa <br />
+            Bride's Parents: Mother - K A Dilani Kumari | Father - R M Sunil Jayasinghe <br />
             & <br />
-            Groom's Parents: Mother - M Helan Dammika Fernando | Father - W A Nelson Meril Fernando
+            Groom's Parents: Mother - W P Chandrika Silva | Father - H D Ranjith Wickramasinghe
           </span>
           Together with their families,{' '}
           <span className="font-serif">joyfully</span> invite you to celebrate
