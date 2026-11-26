@@ -1,6 +1,12 @@
 @import '../node_modules/tailwindcss/index.css';
 @import 'tw-animate-css';
 
+/* Explicit source paths (relative to this file) so class scanning never depends on the build's working directory */
+@source "../app";
+@source "../components";
+@source "../lib";
+@source "../hooks";
+
 @custom-variant dark (&:is(.dark *));
 
 /* Premium White & Gold Theme */
